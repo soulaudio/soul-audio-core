@@ -24,7 +24,7 @@ workflows:
     '.github/workflows/ci-security.yml':
         - 'actions/checkout@v7.0.1'
         - 'anchore/sbom-action@v0.24.4'
-        - 'embarkstudios/cargo-deny-action@v2.1.4'
+        - 'embarkstudios/cargo-deny-action@v2.1.5'
         - 'taiki-e/install-action@v2.90.10'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
@@ -53,9 +53,9 @@ dependencies:
         commit: 'sha1-dfcb83b97731532d72be422cbc51ee64adb6fd56'
         owner_id: 16208487
         repo_id: 399925381
-    'embarkstudios/cargo-deny-action@v2.1.4':
-        ref: 'v2.1.4'
-        commit: 'sha1-81891abc19297b21343b15ef67dc61e4aea74fda'
+    'embarkstudios/cargo-deny-action@v2.1.5':
+        ref: 'v2.1.5'
+        commit: 'sha1-bb119f768ea239e765aeaef5769558d4f21213aa'
         owner_id: 44887257
         repo_id: 228054692
     'github/codeql-action@52cf1852265d99e9bea071b03366fc777a602909':

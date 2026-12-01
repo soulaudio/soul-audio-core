@@ -43,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: EmbarkStudios/cargo-deny-action@v2.1.4
+      - uses: EmbarkStudios/cargo-deny-action@v2.1.5
         with:
           command: check bans licenses sources
 
