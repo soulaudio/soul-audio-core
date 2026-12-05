@@ -86,6 +86,7 @@ const BUDGET: &[(&str, usize)] = &[
     ("soul-audio-firmware", 0),
     ("soul-audio-loudness", 0),
     ("soul-audio-playlist", 0),
+    ("soul-audio-history", 0),
     ("soul-audio-queue", 0),
     // `no_std` libraries the above link: catalog + index are firmware
     // dependencies, eq is a `soul-audio-dsp` dependency.

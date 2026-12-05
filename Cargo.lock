@@ -2531,6 +2531,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "soul-audio-history"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "soul-audio-catalog",
+]
+
+[[package]]
 name = "soul-audio-import"
 version = "0.1.0"
 dependencies = [

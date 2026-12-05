@@ -1,0 +1,30 @@
+[package]
+name = "soul-audio-history"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Portable no_std play-history and listening-statistics engine: an append-only play-event log keyed by durable TrackRef, with recently-played, time-capsule, play-count, top, and totals queries. Shared by the desktop host (soul-player-ng) and the DAP firmware (soul-listener)."
+
+[lints]
+workspace = true
+
+[features]
+default = []
+# Opt-in (de)serialization for JSON export/interop. Off by default so the
+# no-default (DAP) surface stays within the T1 external set.
+serde = ["dep:serde", "soul-audio-catalog/serde"]
+
+[dependencies]
+# The shared durable TrackRef (no_std kernel crate; no new external deps).
+soul-audio-catalog = { path = "../soul-audio-catalog" }
+
+[dependencies.serde]
+version = "1"
+optional = true
+default-features = false
+features = ["derive", "alloc"]
+
+[dev-dependencies]
+# Test-only: exercise the serde round-trips through a concrete JSON serializer.
+serde_json = "1"

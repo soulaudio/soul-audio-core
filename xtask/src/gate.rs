@@ -41,6 +41,7 @@ const SHARED_CRATES: &[&str] = &[
     // the crate under test skip the tests that guard it.
     "soul-audio-eq",
     "soul-audio-playlist",
+    "soul-audio-history",
     "soul-audio-tags",
     "soul-audio-firmware",
 ];

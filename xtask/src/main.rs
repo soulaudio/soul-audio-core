@@ -331,6 +331,27 @@ fn verify() -> Result<(), String> {
         "--features",
         "serde",
     ])?;
+    // The play-history + statistics model the DAP reuses for its own history
+    // UI. Same split as `soul-audio-playlist` above: the pure no_std model,
+    // then with the optional serde export surface.
+    run(&[
+        "build",
+        "-p",
+        "soul-audio-history",
+        "--target",
+        "thumbv7em-none-eabihf",
+        "--no-default-features",
+    ])?;
+    run(&[
+        "build",
+        "-p",
+        "soul-audio-history",
+        "--target",
+        "thumbv7em-none-eabihf",
+        "--no-default-features",
+        "--features",
+        "serde",
+    ])?;
     run(&[
         "build",
         "-p",
